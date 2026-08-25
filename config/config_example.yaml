@@ -1,0 +1,8 @@
+# Replace with local paths
+data_root: ./data/raw
+output_root: ./results
+
+cities:
+  - Beijing
+  - Shanghai
+  - Guangzhou
